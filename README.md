@@ -140,6 +140,16 @@ uvicorn app.main:app --reload
 
 ## 🤝 Paid, Fixed-Scope Help
 
+### Funded Python/API Reliability Repair — $150 (Contra)
+
+**One reproducible failure, one funded milestone.** Keep using the free MIT-licensed demo and regression tests without buying anything. If you need a custom repair for one Python/FastAPI endpoint, malformed or schema-invalid JSON, or one webhook reliability defect, request the [existing $150 fixed-scope engineering service](https://contra.com/s/YeUP6oqq-fast-api-webhook-and-n8n-reliability-fix-48h?utm_source=github&utm_medium=readme&utm_campaign=oss_to_paid_20261202).
+
+- **Before work:** agree in writing on one sanitized reproduction, expected behavior, exclusions and delivery window. Use a Contra fixed-price escrow project or milestone, funded in full and successfully settled before custom implementation starts. An inquiry or unsigned proposal is not funding. Confirm applicable platform fees and the client's total in the actual contract.
+- **Acceptance:** the agreed failing scenario is reproduced and passes after the repair; relevant existing regression tests remain green; valid input behavior is preserved; the agreed error contract is respected. Deliver a minimal patch, reproducible test commands/results and a concise handover runbook. No production deployment or additional workflows unless separately scoped and funded.
+- **Evidence:** [merged public JSON repair](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/pull/5), [successful GitHub CI](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/actions/runs/43513079371), and [SDK and CRM automation case study](https://github.com/zongsm-cmyk/zongsm-cmyk/blob/main/proofs/proofline-sdk-automation-reliability.md). These are engineering demonstrations, not paid-client results.
+
+The optional $95 Gumroad commission below is a separate offer under its own terms, not evidence of a fully funded escrow contract. For the fully funded milestone described here, use Contra. No custom implementation starts on an unfunded agreement.
+
 **One reproducible Python/FastAPI/API issue:** [$95 Gumroad Commission](https://mhamedasskoure.gumroad.com/l/python-api-scoped-commission) — 50% deposit at checkout after written scope agreement; patch/mitigation, regression check and handover delivered within the order. No remote installation or production access.
 
 **Up to three slow PostgreSQL queries:** [Written $300 audit offer](https://github.com/zongsm-cmyk/postgresql-query-optimization-benchmark) — agreed milestone and sanitized EXPLAIN evidence before starting.
