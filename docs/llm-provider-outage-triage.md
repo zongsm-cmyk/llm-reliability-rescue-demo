@@ -67,4 +67,8 @@ For an estimate-and-reliability bundle, [Agency Tech Master Bundle — $15.33 wi
 
 Need help with one reproducible Python/API bug instead? See the [$95 fixed-scope engineering service](https://mhamedasskoure.gumroad.com/l/python-api-scoped-commission?utm_source=github&utm_medium=free_triage_runbook&utm_campaign=llm_failure_diagnostic_20261124), with scope and acceptance agreed before purchase.
 
+### Related failure boundary: repeated agent tool calls
+
+Provider retry limits alone do not detect an agent repeatedly invoking the same tool. Inspect the [free Agent Runaway Guard proof](https://github.com/zongsm-cmyk/agent-runaway-guard-demo) for a separate pre-dispatch guard example. If you need the optional packaged loop, retry-storm and budget controls, review the [Agent Runaway Guard Kit](https://mhamedasskoure.gumroad.com/l/agent-runaway-guard-kit?utm_source=github&utm_medium=technical_runbook&utm_campaign=agent_loop_boundary_20261204). This is a separate paid download, not required by this runbook; production effectiveness must be tested in your own environment.
+
 *Disclosure: Askoure Tools sells these paid products. This entire runbook remains free and usable without a purchase.*
