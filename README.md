@@ -24,6 +24,8 @@ Even correct JSON validation will not fix a broken client intake funnel. We also
 
 ## Evidence: what this repository does and does not prove
 
+**New local experiment (6 December 2026):** [Local LLM reliability and bounded fallback checks](docs/local-model-reliability-20261206.md) — observed synthetic JSON, tool-call, Python repair and fallback tests; no client production or guaranteed latency claims.
+
 | Area | What can be inspected | Limitations |
 | --- | --- | --- |
 | JSON parsing / schema validation | [FastAPI validation code](app/main.py), [strict JSON example](examples/strict_json_decoder.py) and [tests](tests/) | No independently audited real-client failure-rate claims. |
